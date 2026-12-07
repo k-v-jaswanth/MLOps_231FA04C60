@@ -1,0 +1,396 @@
+{
+  "selected_candidate": "logistic_regression__raw",
+  "selected_model": "logistic_regression",
+  "selected_feature_set": "raw",
+  "selected_parameters": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1500,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 21,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "selected_decision_threshold": 0.665,
+  "validation": {
+    "macro_f1": 0.8420799914637833,
+    "precision": 0.8736842105263158,
+    "recall": 0.7685185185185185,
+    "accuracy": 0.8458333333333333,
+    "confusion_matrix": [
+      [
+        120,
+        12
+      ],
+      [
+        25,
+        83
+      ]
+    ]
+  },
+  "baseline_candidate": "logistic_regression__raw",
+  "candidate_results": [
+    {
+      "candidate": "logistic_regression__raw",
+      "model": "logistic_regression",
+      "feature_set": "raw",
+      "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1500,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 21,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "decision_threshold": 0.665,
+      "cv_macro_f1": null,
+      "validation": {
+        "macro_f1": 0.8420799914637833,
+        "precision": 0.8736842105263158,
+        "recall": 0.7685185185185185,
+        "accuracy": 0.8458333333333333,
+        "confusion_matrix": [
+          [
+            120,
+            12
+          ],
+          [
+            25,
+            83
+          ]
+        ]
+      },
+      "mlflow_run_id": "bf84bd78459d4ee69e7cac98c47aaba4"
+    },
+    {
+      "candidate": "random_forest__raw",
+      "model": "random_forest",
+      "feature_set": "raw",
+      "parameters": {
+        "classifier__max_depth": 8,
+        "classifier__min_samples_leaf": 3
+      },
+      "decision_threshold": 0.5800000000000001,
+      "cv_macro_f1": 0.7453465658659496,
+      "validation": {
+        "macro_f1": 0.8159738939710052,
+        "precision": 0.8494623655913979,
+        "recall": 0.7314814814814815,
+        "accuracy": 0.8208333333333333,
+        "confusion_matrix": [
+          [
+            118,
+            14
+          ],
+          [
+            29,
+            79
+          ]
+        ]
+      },
+      "mlflow_run_id": "6e39b73dbd3b40ca960313ca9e5f33a7"
+    },
+    {
+      "candidate": "gradient_boosting__engineered",
+      "model": "gradient_boosting",
+      "feature_set": "engineered",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 21,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "decision_threshold": 0.365,
+      "cv_macro_f1": null,
+      "validation": {
+        "macro_f1": 0.8037544146557873,
+        "precision": 0.7520661157024794,
+        "recall": 0.8425925925925926,
+        "accuracy": 0.8041666666666667,
+        "confusion_matrix": [
+          [
+            102,
+            30
+          ],
+          [
+            17,
+            91
+          ]
+        ]
+      },
+      "mlflow_run_id": "0381714075a14dd4b2b12bdfbfb3c65d"
+    },
+    {
+      "candidate": "logistic_regression__engineered",
+      "model": "logistic_regression",
+      "feature_set": "engineered",
+      "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1500,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 21,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "decision_threshold": 0.5449999999999999,
+      "cv_macro_f1": null,
+      "validation": {
+        "macro_f1": 0.8400673400673401,
+        "precision": 0.8240740740740741,
+        "recall": 0.8240740740740741,
+        "accuracy": 0.8416666666666667,
+        "confusion_matrix": [
+          [
+            113,
+            19
+          ],
+          [
+            19,
+            89
+          ]
+        ]
+      },
+      "mlflow_run_id": "c460a14aa11d45409ac508bab38c6748"
+    },
+    {
+      "candidate": "random_forest__engineered",
+      "model": "random_forest",
+      "feature_set": "engineered",
+      "parameters": {
+        "classifier__max_depth": null,
+        "classifier__min_samples_leaf": 3
+      },
+      "decision_threshold": 0.52,
+      "cv_macro_f1": 0.7513112932831808,
+      "validation": {
+        "macro_f1": 0.8269768423273725,
+        "precision": 0.819047619047619,
+        "recall": 0.7962962962962963,
+        "accuracy": 0.8291666666666667,
+        "confusion_matrix": [
+          [
+            113,
+            19
+          ],
+          [
+            22,
+            86
+          ]
+        ]
+      },
+      "mlflow_run_id": "6e475e48df144688865446147f6db5f5"
+    },
+    {
+      "candidate": "gradient_boosting__raw",
+      "model": "gradient_boosting",
+      "feature_set": "raw",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 21,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "decision_threshold": 0.575,
+      "cv_macro_f1": null,
+      "validation": {
+        "macro_f1": 0.816940133037694,
+        "precision": 0.8350515463917526,
+        "recall": 0.75,
+        "accuracy": 0.8208333333333333,
+        "confusion_matrix": [
+          [
+            116,
+            16
+          ],
+          [
+            27,
+            81
+          ]
+        ]
+      },
+      "mlflow_run_id": "6d59eb015e1a42c580145eb9151a0fbd"
+    }
+  ],
+  "locked_test": {
+    "V1": {
+      "selected": {
+        "macro_f1": 0.723801103111448,
+        "precision": 0.7037037037037037,
+        "recall": 0.6031746031746031,
+        "accuracy": 0.74375,
+        "confusion_matrix": [
+          [
+            81,
+            16
+          ],
+          [
+            25,
+            38
+          ]
+        ]
+      },
+      "logistic_regression_baseline": {
+        "macro_f1": 0.723801103111448,
+        "precision": 0.7037037037037037,
+        "recall": 0.6031746031746031,
+        "accuracy": 0.74375,
+        "confusion_matrix": [
+          [
+            81,
+            16
+          ],
+          [
+            25,
+            38
+          ]
+        ]
+      },
+      "records": 160
+    },
+    "V2": {
+      "selected": {
+        "macro_f1": 0.7698209718670077,
+        "precision": 0.8222222222222222,
+        "recall": 0.7872340425531915,
+        "accuracy": 0.775,
+        "confusion_matrix": [
+          [
+            25,
+            8
+          ],
+          [
+            10,
+            37
+          ]
+        ]
+      },
+      "logistic_regression_baseline": {
+        "macro_f1": 0.7698209718670077,
+        "precision": 0.8222222222222222,
+        "recall": 0.7872340425531915,
+        "accuracy": 0.775,
+        "confusion_matrix": [
+          [
+            25,
+            8
+          ],
+          [
+            10,
+            37
+          ]
+        ]
+      },
+      "records": 80
+    },
+    "pooled": {
+      "selected": {
+        "macro_f1": 0.7499955860802627,
+        "precision": 0.7575757575757576,
+        "recall": 0.6818181818181818,
+        "accuracy": 0.7541666666666667,
+        "confusion_matrix": [
+          [
+            106,
+            24
+          ],
+          [
+            35,
+            75
+          ]
+        ]
+      },
+      "logistic_regression_baseline": {
+        "macro_f1": 0.7499955860802627,
+        "precision": 0.7575757575757576,
+        "recall": 0.6818181818181818,
+        "accuracy": 0.7541666666666667,
+        "confusion_matrix": [
+          [
+            106,
+            24
+          ],
+          [
+            35,
+            75
+          ]
+        ]
+      },
+      "records": 240
+    }
+  },
+  "dataset_versions": {
+    "V1": {
+      "rows": 800,
+      "seed": 42
+    },
+    "V2": {
+      "rows": 400,
+      "seed": 43
+    }
+  },
+  "split_counts": {
+    "train": 720,
+    "validation": 240,
+    "test": 240
+  },
+  "model_path": "D:\\jashu\\artifacts\\final_pipeline.joblib",
+  "mlflow_run_id": "331ad1cc67564a1aa216075503ef775c",
+  "registered_model_name": "LabTurnaroundDelayClassifier",
+  "registered_model_version": 2,
+  "mlflow_evidence_path": "D:\\jashu\\mlflow_evidence\\tracking_summary.json"
+}

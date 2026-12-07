@@ -1,0 +1,215 @@
+{
+  "tracking_store": "local SQLite at mlruns/mlflow.db",
+  "experiment": "diagnostic-lab-turnaround",
+  "candidate_runs": [
+    {
+      "candidate": "logistic_regression__raw",
+      "mlflow_run_id": "bf84bd78459d4ee69e7cac98c47aaba4",
+      "validation": {
+        "macro_f1": 0.8420799914637833,
+        "precision": 0.8736842105263158,
+        "recall": 0.7685185185185185,
+        "accuracy": 0.8458333333333333,
+        "confusion_matrix": [
+          [
+            120,
+            12
+          ],
+          [
+            25,
+            83
+          ]
+        ]
+      },
+      "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1500,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 21,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "candidate": "random_forest__raw",
+      "mlflow_run_id": "6e39b73dbd3b40ca960313ca9e5f33a7",
+      "validation": {
+        "macro_f1": 0.8159738939710052,
+        "precision": 0.8494623655913979,
+        "recall": 0.7314814814814815,
+        "accuracy": 0.8208333333333333,
+        "confusion_matrix": [
+          [
+            118,
+            14
+          ],
+          [
+            29,
+            79
+          ]
+        ]
+      },
+      "parameters": {
+        "classifier__max_depth": 8,
+        "classifier__min_samples_leaf": 3
+      }
+    },
+    {
+      "candidate": "gradient_boosting__engineered",
+      "mlflow_run_id": "0381714075a14dd4b2b12bdfbfb3c65d",
+      "validation": {
+        "macro_f1": 0.8037544146557873,
+        "precision": 0.7520661157024794,
+        "recall": 0.8425925925925926,
+        "accuracy": 0.8041666666666667,
+        "confusion_matrix": [
+          [
+            102,
+            30
+          ],
+          [
+            17,
+            91
+          ]
+        ]
+      },
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 21,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "candidate": "logistic_regression__engineered",
+      "mlflow_run_id": "c460a14aa11d45409ac508bab38c6748",
+      "validation": {
+        "macro_f1": 0.8400673400673401,
+        "precision": 0.8240740740740741,
+        "recall": 0.8240740740740741,
+        "accuracy": 0.8416666666666667,
+        "confusion_matrix": [
+          [
+            113,
+            19
+          ],
+          [
+            19,
+            89
+          ]
+        ]
+      },
+      "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1500,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 21,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "candidate": "random_forest__engineered",
+      "mlflow_run_id": "6e475e48df144688865446147f6db5f5",
+      "validation": {
+        "macro_f1": 0.8269768423273725,
+        "precision": 0.819047619047619,
+        "recall": 0.7962962962962963,
+        "accuracy": 0.8291666666666667,
+        "confusion_matrix": [
+          [
+            113,
+            19
+          ],
+          [
+            22,
+            86
+          ]
+        ]
+      },
+      "parameters": {
+        "classifier__max_depth": null,
+        "classifier__min_samples_leaf": 3
+      }
+    },
+    {
+      "candidate": "gradient_boosting__raw",
+      "mlflow_run_id": "6d59eb015e1a42c580145eb9151a0fbd",
+      "validation": {
+        "macro_f1": 0.816940133037694,
+        "precision": 0.8350515463917526,
+        "recall": 0.75,
+        "accuracy": 0.8208333333333333,
+        "confusion_matrix": [
+          [
+            116,
+            16
+          ],
+          [
+            27,
+            81
+          ]
+        ]
+      },
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 21,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    }
+  ],
+  "selected_candidate": "logistic_regression__raw",
+  "selected_run_id": "331ad1cc67564a1aa216075503ef775c",
+  "registered_model_name": "LabTurnaroundDelayClassifier",
+  "registered_model_version": 2,
+  "locked_test_evaluated_after_selection": true
+}

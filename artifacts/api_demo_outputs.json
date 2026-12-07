@@ -1,0 +1,35 @@
+[
+  {
+    "status_code": 200,
+    "response": {
+      "prediction": 0,
+      "result": "On Schedule"
+    }
+  },
+  {
+    "status_code": 200,
+    "response": {
+      "prediction": 1,
+      "result": "Deadline at Risk"
+    }
+  },
+  {
+    "status_code": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "greater_than_equal",
+          "loc": [
+            "body",
+            "pending_samples"
+          ],
+          "msg": "Input should be greater than or equal to 0",
+          "input": -1,
+          "ctx": {
+            "ge": 0
+          }
+        }
+      ]
+    }
+  }
+]
